@@ -232,6 +232,7 @@
       institution: NashAgri, An Agritech B2C Organization, Maharashtra, India
       year: July 2021 - Jan 2023
       description:
+        - "**Marketplace and ERP**: Led development of an online marketplace for onion traders that passed $300,000 in gross merchandise value within four months, and worked on-site to build an ERP system for trading firms."
         - "**Product Systems**: Built a cross-platform CRM from scratch to manage vendor transactions and inventory; added ML analytics to improve operational visibility and decision-making."
         - "**Data & Geo Analytics**: Managed geospatial data for 45,000+ farmers across 25,000+ regions (MongoDB, GeoJSON) to improve supply chain visibility and generate strategic insights."
         - "**Backend Features**: Delivered 5+ core features (invoice generation, RBAC, real-time auctions) supporting a 40% increase in vendor transactions in the first quarter."
